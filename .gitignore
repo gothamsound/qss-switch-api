@@ -1,0 +1,13 @@
+# your real config holds an admin password - never commit it
+config.yaml
+*.local.yaml
+
+# token caches, if you add any
+*.jwt
+.qss-token
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/

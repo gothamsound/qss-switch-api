@@ -1,0 +1,12 @@
+# Copy this to config.yaml (which is gitignored) and fill it in:
+#     cp config.example.yaml config.yaml && chmod 600 config.yaml
+#
+# This file holds a plaintext admin password. chmod 600 it, and prefer the
+# QSS_HOST / QSS_USER / QSS_PASSWORD environment variables where you can.
+#
+# You do not need this file at all if you use environment variables.
+
+host: 192.168.0.2        # your switch's IP or hostname
+user: admin
+password: changeme       # plaintext admin password - lock this file down
+verify_tls: false        # QSS ships a self-signed cert; false skips verification (trusted LAN only)
